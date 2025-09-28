@@ -1,0 +1,29 @@
+#container {
+  background-color: purple;
+  display: flex;
+  color: white;
+}
+
+@media only screen and (min-width: 368px) and (max-width: 768px) {
+  #container {
+    /* display: none; */
+    flex-direction: column;
+    background-color: black;
+  }
+  body {
+    background-color: blue;
+  }
+}
+
+/* ease-in : slow start and speed up */
+/* ease-out: fast then slow */
+
+/* #container:hover {
+  transform: translate(100px, 100px) rotate(90deg);
+  width: 400px;
+} */
+
+/* 1200px > large screens */
+/* 998px - 1200px = laptop screens */
+/* 769px - 997px = tablets */
+/* 368px - 768px = mobiles */
